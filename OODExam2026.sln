@@ -1,9 +1,11 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37314.3 d17.14
+VisualStudioVersion = 17.14.37314.3
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OODExam2026", "OODExam2026.csproj", "{9AB64EF5-9098-4657-97C7-D06BB6EC3C6C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OODexamDb", "..\OODexamDb\OODexamDb.csproj", "{414DF308-A571-4921-8A35-9D70355C3E89}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OODMainWindow2026", "..\OODMainWindow2026\OODMainWindow2026.csproj", "{0EB206A0-FAE4-4109-A7C9-502A5330C6C6}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +13,14 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{9AB64EF5-9098-4657-97C7-D06BB6EC3C6C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{9AB64EF5-9098-4657-97C7-D06BB6EC3C6C}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{9AB64EF5-9098-4657-97C7-D06BB6EC3C6C}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{9AB64EF5-9098-4657-97C7-D06BB6EC3C6C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{414DF308-A571-4921-8A35-9D70355C3E89}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{414DF308-A571-4921-8A35-9D70355C3E89}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{414DF308-A571-4921-8A35-9D70355C3E89}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{414DF308-A571-4921-8A35-9D70355C3E89}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0EB206A0-FAE4-4109-A7C9-502A5330C6C6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0EB206A0-FAE4-4109-A7C9-502A5330C6C6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0EB206A0-FAE4-4109-A7C9-502A5330C6C6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0EB206A0-FAE4-4109-A7C9-502A5330C6C6}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
